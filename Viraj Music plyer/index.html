@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Music Player Updated</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+  <div class="player">
+    <div class="top-bar">
+      <h2>Music Player</h2>
+      <button id="themeToggle">🌙</button>
+    </div>
+
+    <div class="cover" id="cover"></div>
+
+    <div class="meta">
+      <h2 id="title">Title</h2>
+      <p id="artist">Artist</p>
+    </div>
+
+    <audio id="audio"></audio>
+
+    <div class="controls">
+      <button id="prev">⟸</button>
+      <button id="play">▶</button>
+      <button id="next">⟹</button>
+    </div>
+
+    <div class="progress-wrap">
+      <span id="current">0:00</span>
+      <input type="range" id="progress" min="0" max="100" value="0">
+      <span id="duration">0:00</span>
+    </div>
+
+    <div class="playlist-section">
+      <button id="togglePlaylist">Playlist ▼</button>
+      <ul id="playlist" class="playlist hidden"></ul>
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
